@@ -21,7 +21,7 @@
     "--nosign"
   ],
   "disabled": [],
-  "endTimestamp": 1796766726476,
+  "endTimestamp": 1796766819743,
   "failedBuilds": {},
   "jarsigner": "/usr/lib/jvm/java-21-openjdk-amd64/bin/jarsigner",
   "keytool": "/usr/lib/jvm/java-21-openjdk-amd64/bin/keytool",
@@ -35,17 +35,17 @@
     "io.github.pocketpenguinapp"
   ],
   "stages": {
-    "archive_old_apks archive": 1796766720378,
-    "delete_disabled_builds": 1796766718730,
-    "index.make archive": 1796766720380,
-    "index.make repo": 1796766724110,
-    "prepare_apps archive": 1796766720379,
-    "prepare_apps repo": 1796766722597,
-    "process_apks": 1796766718731,
-    "read_added_date_from_all_apks": 1796766720377,
-    "remove_apks": 1796766720376,
-    "scan_repo_files": 1796766720374
+    "archive_old_apks archive": 1796766813867,
+    "delete_disabled_builds": 1796766813119,
+    "index.make archive": 1796766813870,
+    "index.make repo": 1796766817767,
+    "prepare_apps archive": 1796766813869,
+    "prepare_apps repo": 1796766816278,
+    "process_apks": 1796766813120,
+    "read_added_date_from_all_apks": 1796766813867,
+    "remove_apks": 1796766813865,
+    "scan_repo_files": 1796766813864
   },
-  "startTimestamp": 1796766718000,
+  "startTimestamp": 1796766813000,
   "subcommand": "update"
 }

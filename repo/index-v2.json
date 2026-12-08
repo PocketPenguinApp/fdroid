@@ -14,7 +14,7 @@
       }
     },
     "address": "https://pocketpenguinapp.github.io/fdroid/repo",
-    "timestamp": 1796766724000,
+    "timestamp": 1796766817000,
     "categories": {
       "System": {
         "name": {
@@ -26,12 +26,12 @@
   "packages": {
     "io.github.pocketpenguinapp": {
       "metadata": {
-        "added": 1796766720000,
+        "added": 1796766813000,
         "categories": [
           "System"
         ],
         "changelog": "https://github.com/PocketPenguinApp/pocket-penguin/releases",
-        "lastUpdated": 1796766720000,
+        "lastUpdated": 1796766813000,
         "license": "GPL-3.0-only",
         "sourceCode": "https://github.com/PocketPenguinApp/pocket-penguin",
         "webSite": "https://github.com/PocketPenguinApp/pocket-penguin",
@@ -82,7 +82,7 @@
       },
       "versions": {
         "27463f78c78b977d3663ae6fda9ba49d3ec88747b156fc6707132841253949ae": {
-          "added": 1796766720000,
+          "added": 1796766813000,
           "file": {
             "name": "/pocket-penguin-0.1.0.apk",
             "sha256": "27463f78c78b977d3663ae6fda9ba49d3ec88747b156fc6707132841253949ae",
