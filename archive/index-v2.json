@@ -1,0 +1,20 @@
+{
+  "repo": {
+    "name": {
+      "en-US": "My First F-Droid Archive Demo"
+    },
+    "description": {
+      "en-US": "These are the apps that have been archived from the main repo."
+    },
+    "icon": {
+      "en-US": {
+        "name": "/icons/icon.png",
+        "sha256": "bbf44142aec4f4310fad4188ef5d812c8617038a5f88257d930febb745c3c8d2",
+        "size": 29327
+      }
+    },
+    "address": "https://pocketpenguinapp.github.io/fdroid/archive",
+    "timestamp": 1796766720000
+  },
+  "packages": {}
+}

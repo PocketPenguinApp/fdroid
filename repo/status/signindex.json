@@ -1,0 +1,1 @@
+{"/etc/issue.net":"Debian GNU/Linux 13","commandLine":["/opt/fdroid/bin/fdroid signindex"],"endTimestamp":1796766731429,"signed":["repo/index.jar","repo/index-v1.json","repo/entry.json","archive/index.jar","archive/index-v1.json","archive/entry.json"],"startTimestamp":1796766726000,"subcommand":"signindex"}

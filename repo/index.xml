@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<fdroid>
+	<repo icon="icon.png" name="Pocket Penguin" pubkey="308204fd308202e5a003020102020831eee7960d038c62300d06092a864886f70d01010c0500302c312a302806035504031321506f636b65742050656e6775696e20462d44726f6964207265706f7369746f72793020170d3236313230383231333735335a180f32313236313131343231333735335a302c312a302806035504031321506f636b65742050656e6775696e20462d44726f6964207265706f7369746f727930820222300d06092a864886f70d01010105000382020f003082020a02820201008ea5fafbe965cfc090a0695943462ccc4eadc898ebb8539e04daa1d556b5a9b920633633ef4a90f33cf95a1dc75f96efdef84af045b57bd45e7b406dc02777cf87b9dc89a52545cc83f65ac57104d6046a677ebd4fb4b7b7c525dab3487d3ce45354a4fa91ca9658327ab15b84b5f55108abff17ef656c9170d061f2361ee3f8c97bb90ebd6418511404ea247887f3f9d0dfd81a78d0d892ee98db0d188fd4bc2969e6da5965ec4fabc65b652203d75b7a5fa5f22b13dd59f563d2d47be0d49e0d2f96841f3ea22479de3e7613f01b2723d07fdcd4eaef500d75fbcd7d3756927d5559d93b4c7295a8259e78304030e5b94fdc5ec0bb4f62f3f38966fdfa0860bb5847876c9e1677ab9f1e9f432d808f8f82443d938c9a05b5a7cd52c29f66f56aff118bef74446c90e612682d80050895de617a4438644723edd8ad6711b0c168f88820b2118f82e05393ac2f77afb3c3cc68223898fd61f73892c66c60c5c16417dec12998312f586b856da5ceb54735081297dbc07955e915fa4d2c0bf39f90f0541fc5d869f208aac23f466de3faab1ef45896c482332e4c2b5da197dc0e5538880306164bd04a91bc9b1637833571ffc7efc828b4716e8d54862d0ec9870ef32fe83d1c7088c3a609492d7efe9e33ae7ca7d253cd14abf9c701e43f1ff11635ffa055f9fd737713cbb15b6ac2a9fa0a97bec150189002f78551475ce17b0203010001a321301f301d0603551d0e041604140e63066d7d4ffffbed4c6d35579aa37560ab0230300d06092a864886f70d01010c050003820201006fa3d40368129d333a669bff9df2e28a46adbf02a21ea268fb4835ceac6d5e7638393fec144f4deae57e23259f9592ad46ee4ef89848bc78e6da3bc5ac15c366731050a11ac28cb0c6ca782e30e764345c0a976ca770eb5c4b44201ba394a5c9fd5412d6a4a9906f82128f8440ce0daea3acebb3dbfbd23f8f35e2b5ebd414d25a3b9168c3f255f8117d98f27249392e4e81a80740ae69c688e611779e977417c83897452eead9eca5a21ab93ab585a0a46a8a28618d38afe0d5b0bab637982cfea976f30b2bb7a5c1a769626570489480c61dcc6af348ec89e1eb400b28a25b5858ed59f4fd0ef6e952c2c430df17e8084bfc2b7ffa5f5f6adf59a599b3c4fa9fc1b78d4463679b7eb596ea0cad9525dd46405669cfee38e0e6b233358876ba035f3c2c4554c40410e38f5e869eb2cda53039e773e48a7c25b401ae59aab0fc9adce59a46e7fd1da57f7659128a5f4d802b22a8bf26d721e3896481e6aa8c4be7b1e2ae3d3c429efa493854651232091a654258b05e05e8427d4959e6a3c143e5fa602531f02fcadbb5d489cc75c502312f5e12fa1fdb159f1bff267ba70f9d3cbbc5000ba64528efc57d55215be4ac197dc3bf45e25a90edc69fa52b48325b4b26eb74c53b679b7353b4031ff26eef515be007974b049f633e9dd66ad5a760283d14595460e48aad31446b35d84715566ca07de6d246d38390f063f584c867" timestamp="1796766724" url="https://pocketpenguinapp.github.io/fdroid/repo" version="20002">
+		<description>The official F-Droid repository for Pocket Penguin, a rootless mobile Linux desktop container for Android. Source: https://github.com/PocketPenguinApp/pocket-penguin</description>
+	</repo>
+	<application id="io.github.pocketpenguinapp">
+		<id>io.github.pocketpenguinapp</id>
+		<added>2026-12-08</added>
+		<lastupdated>2026-12-08</lastupdated>
+		<name>Pocket Penguin</name>
+		<summary>Rootless mobile Linux desktop container: Plasma, GPU, sound and Steam</summary>
+		<desc>&lt;p&gt;&lt;b&gt;Pocket Penguin&lt;/b&gt; runs a full Arch Linux ARM desktop on your Android phone or tablet, with no root needed. Linux runs in a proot container inside the app, and the app shows its desktop through its own Wayland compositor.&lt;/p&gt;
+
+&lt;ul&gt;
+&lt;li&gt;&lt;b&gt;KDE Plasma Mobile on the GPU&lt;/b&gt; (Turnip Vulkan driver and Zink on Adreno GPUs, zero-copy buffers), or Xfce&lt;/li&gt;
+&lt;li&gt;&lt;b&gt;Sound&lt;/b&gt; through PipeWire to Android's audio output&lt;/li&gt;
+&lt;li&gt;&lt;b&gt;Clipboard sharing&lt;/b&gt; with Android, text and images&lt;/li&gt;
+&lt;li&gt;&lt;b&gt;Game controllers&lt;/b&gt;, each presented to Linux as itself, with gyro where Android provides it&lt;/li&gt;
+&lt;li&gt;&lt;b&gt;Steam&lt;/b&gt; (x86 games through FEX) in a Game Mode session at the screen's full resolution&lt;/li&gt;
+&lt;li&gt;&lt;b&gt;Sleep&lt;/b&gt;: Linux pauses while the app is in the background and resumes where it was&lt;/li&gt;
+&lt;li&gt;Android notifications on the Linux desktop, the Android keyboard in Linux apps, Linux updates from the desktop&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;p&gt;Pocket Penguin works best with a large screen, a keyboard and a mouse, but touch works too. Only 64-bit ARM devices are supported. Plasma Mobile on the GPU needs a Qualcomm Adreno GPU; other GPUs fall back to software drawing.&lt;/p&gt;
+
+&lt;p&gt;&lt;b&gt;Credit:&lt;/b&gt; Pocket Penguin is a community fork of &lt;a href=&quot;https://github.com/localdesktop/localdesktop.github.io&quot;&gt;Local Desktop&lt;/a&gt;, and all credit for the original app goes to the Local Desktop developers. Source code and changes of this fork: &lt;a href=&quot;https://github.com/PocketPenguinApp/pocket-penguin&quot;&gt;github.com/PocketPenguinApp/pocket-penguin&lt;/a&gt;. Pocket Penguin isn't endorsed by or affiliated with the Local Desktop project.&lt;/p&gt;
+
+&lt;p&gt;&lt;b&gt;Non-free add-ons:&lt;/b&gt; Steam and most games are proprietary software that the app can download and run in Linux; the app itself is free software under the GPL-3.0.&lt;/p&gt;
+</desc>
+		<license>GPL-3.0-only</license>
+		<categories>System</categories>
+		<category>System</category>
+		<web>https://github.com/PocketPenguinApp/pocket-penguin</web>
+		<source>https://github.com/PocketPenguinApp/pocket-penguin</source>
+		<tracker></tracker>
+		<changelog>https://github.com/PocketPenguinApp/pocket-penguin/releases</changelog>
+		<author>Pocket Penguin contributors</author>
+		<marketversion></marketversion>
+		<marketvercode>100</marketvercode>
+		<antifeatures>NonFreeAdd,NonFreeNet</antifeatures>
+		<package>
+			<version>0.1.0</version>
+			<versioncode>100</versioncode>
+			<apkname>pocket-penguin-0.1.0.apk</apkname>
+			<hash type="sha256">27463f78c78b977d3663ae6fda9ba49d3ec88747b156fc6707132841253949ae</hash>
+			<size>17624113</size>
+			<sdkver>24</sdkver>
+			<targetSdkVersion>36</targetSdkVersion>
+			<added>2026-12-08</added>
+			<sig>34eda9318404538c270b0140fdf22679</sig>
+			<permissions>ACCESS_NETWORK_STATE,FOREGROUND_SERVICE,FOREGROUND_SERVICE_SPECIAL_USE,INTERNET,MANAGE_EXTERNAL_STORAGE,POST_NOTIFICATIONS,READ_EXTERNAL_STORAGE,WRITE_EXTERNAL_STORAGE</permissions>
+			<uses-permission maxSdkVersion="28" name="android.permission.WRITE_EXTERNAL_STORAGE"/>
+			<nativecode>arm64-v8a</nativecode>
+		</package>
+	</application>
+</fdroid>

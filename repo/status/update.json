@@ -1,0 +1,51 @@
+{
+  "/etc/issue.net": "Debian GNU/Linux 13",
+  "antiFeatures": {
+    "NonFreeAdd": {
+      "apps": [
+        "io.github.pocketpenguinapp"
+      ]
+    },
+    "NonFreeNet": {
+      "apps": [
+        "io.github.pocketpenguinapp"
+      ]
+    }
+  },
+  "apksigner": "/usr/bin/apksigner",
+  "archivePolicy0": [],
+  "commandLine": [
+    "/opt/fdroid/bin/fdroid update",
+    "--create-metadata",
+    "--pretty",
+    "--nosign"
+  ],
+  "disabled": [],
+  "endTimestamp": 1796766726476,
+  "failedBuilds": {},
+  "jarsigner": "/usr/lib/jvm/java-21-openjdk-amd64/bin/jarsigner",
+  "keytool": "/usr/lib/jvm/java-21-openjdk-amd64/bin/keytool",
+  "needsUpdate": [
+    "io.github.pocketpenguinapp"
+  ],
+  "noPackages": [
+    "io.github.pocketpenguinapp"
+  ],
+  "noUpdateCheck": [
+    "io.github.pocketpenguinapp"
+  ],
+  "stages": {
+    "archive_old_apks archive": 1796766720378,
+    "delete_disabled_builds": 1796766718730,
+    "index.make archive": 1796766720380,
+    "index.make repo": 1796766724110,
+    "prepare_apps archive": 1796766720379,
+    "prepare_apps repo": 1796766722597,
+    "process_apks": 1796766718731,
+    "read_added_date_from_all_apks": 1796766720377,
+    "remove_apks": 1796766720376,
+    "scan_repo_files": 1796766720374
+  },
+  "startTimestamp": 1796766718000,
+  "subcommand": "update"
+}
