@@ -14,7 +14,7 @@
       }
     },
     "address": "https://pocketpenguinapp.github.io/fdroid/archive",
-    "timestamp": 1797018404000,
+    "timestamp": 1797027416000,
     "categories": {
       "System": {
         "name": {
@@ -26,12 +26,12 @@
   "packages": {
     "io.github.pocketpenguinapp": {
       "metadata": {
-        "added": 1797018402000,
+        "added": 1797027413000,
         "categories": [
           "System"
         ],
         "changelog": "https://github.com/PocketPenguinApp/pocket-penguin/releases",
-        "lastUpdated": 1797018404000,
+        "lastUpdated": 1797027416000,
         "license": "GPL-3.0-only",
         "sourceCode": "https://github.com/PocketPenguinApp/pocket-penguin",
         "webSite": "https://github.com/PocketPenguinApp/pocket-penguin",
@@ -42,8 +42,67 @@
         "preferredSigner": "c09ded4c87846cda7d8a4b816c5749f9da938cd49f1e37beee473caedf2d48e0"
       },
       "versions": {
+        "56c0700a96ebe3657cd3124c6c65113c12747eedc37c675a6d5429f78c89bbed": {
+          "added": 1797027414000,
+          "file": {
+            "name": "/pocket-penguin-0.1.1.apk",
+            "sha256": "56c0700a96ebe3657cd3124c6c65113c12747eedc37c675a6d5429f78c89bbed",
+            "size": 17673265
+          },
+          "manifest": {
+            "nativecode": [
+              "arm64-v8a"
+            ],
+            "versionName": "0.1.1",
+            "versionCode": 101,
+            "usesSdk": {
+              "minSdkVersion": 24,
+              "targetSdkVersion": 36
+            },
+            "signer": {
+              "sha256": [
+                "c09ded4c87846cda7d8a4b816c5749f9da938cd49f1e37beee473caedf2d48e0"
+              ]
+            },
+            "usesPermission": [
+              {
+                "name": "android.permission.INTERNET"
+              },
+              {
+                "name": "android.permission.ACCESS_NETWORK_STATE"
+              },
+              {
+                "name": "android.permission.POST_NOTIFICATIONS"
+              },
+              {
+                "name": "android.permission.FOREGROUND_SERVICE"
+              },
+              {
+                "name": "android.permission.FOREGROUND_SERVICE_SPECIAL_USE"
+              },
+              {
+                "name": "android.permission.MANAGE_EXTERNAL_STORAGE"
+              },
+              {
+                "name": "android.permission.READ_EXTERNAL_STORAGE"
+              },
+              {
+                "name": "android.permission.WRITE_EXTERNAL_STORAGE",
+                "maxSdkVersion": 28
+              }
+            ]
+          },
+          "antiFeatures": {
+            "NonFreeAdd": {
+              "en-US": "Can install and run Steam and proprietary games inside the Linux desktop."
+            },
+            "NonFreeNet": {
+              "en-US": "Steam and its games use Valve's proprietary network services."
+            }
+          }
+        },
         "27463f78c78b977d3663ae6fda9ba49d3ec88747b156fc6707132841253949ae": {
-          "added": 1797018402000,
+          "added": 1797027413000,
           "file": {
             "name": "/pocket-penguin-0.1.0.apk",
             "sha256": "27463f78c78b977d3663ae6fda9ba49d3ec88747b156fc6707132841253949ae",
