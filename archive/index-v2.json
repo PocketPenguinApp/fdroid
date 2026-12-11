@@ -14,7 +14,94 @@
       }
     },
     "address": "https://pocketpenguinapp.github.io/fdroid/archive",
-    "timestamp": 1796921613000
+    "timestamp": 1797018404000,
+    "categories": {
+      "System": {
+        "name": {
+          "en-US": "System"
+        }
+      }
+    }
   },
-  "packages": {}
+  "packages": {
+    "io.github.pocketpenguinapp": {
+      "metadata": {
+        "added": 1797018402000,
+        "categories": [
+          "System"
+        ],
+        "changelog": "https://github.com/PocketPenguinApp/pocket-penguin/releases",
+        "lastUpdated": 1797018404000,
+        "license": "GPL-3.0-only",
+        "sourceCode": "https://github.com/PocketPenguinApp/pocket-penguin",
+        "webSite": "https://github.com/PocketPenguinApp/pocket-penguin",
+        "authorName": "Pocket Penguin contributors",
+        "name": {
+          "en-US": "Pocket Penguin"
+        },
+        "preferredSigner": "c09ded4c87846cda7d8a4b816c5749f9da938cd49f1e37beee473caedf2d48e0"
+      },
+      "versions": {
+        "27463f78c78b977d3663ae6fda9ba49d3ec88747b156fc6707132841253949ae": {
+          "added": 1797018402000,
+          "file": {
+            "name": "/pocket-penguin-0.1.0.apk",
+            "sha256": "27463f78c78b977d3663ae6fda9ba49d3ec88747b156fc6707132841253949ae",
+            "size": 17624113
+          },
+          "manifest": {
+            "nativecode": [
+              "arm64-v8a"
+            ],
+            "versionName": "0.1.0",
+            "versionCode": 100,
+            "usesSdk": {
+              "minSdkVersion": 24,
+              "targetSdkVersion": 36
+            },
+            "signer": {
+              "sha256": [
+                "c09ded4c87846cda7d8a4b816c5749f9da938cd49f1e37beee473caedf2d48e0"
+              ]
+            },
+            "usesPermission": [
+              {
+                "name": "android.permission.INTERNET"
+              },
+              {
+                "name": "android.permission.ACCESS_NETWORK_STATE"
+              },
+              {
+                "name": "android.permission.POST_NOTIFICATIONS"
+              },
+              {
+                "name": "android.permission.FOREGROUND_SERVICE"
+              },
+              {
+                "name": "android.permission.FOREGROUND_SERVICE_SPECIAL_USE"
+              },
+              {
+                "name": "android.permission.MANAGE_EXTERNAL_STORAGE"
+              },
+              {
+                "name": "android.permission.READ_EXTERNAL_STORAGE"
+              },
+              {
+                "name": "android.permission.WRITE_EXTERNAL_STORAGE",
+                "maxSdkVersion": 28
+              }
+            ]
+          },
+          "antiFeatures": {
+            "NonFreeAdd": {
+              "en-US": "Can install and run Steam and proprietary games inside the Linux desktop."
+            },
+            "NonFreeNet": {
+              "en-US": "Steam and its games use Valve's proprietary network services."
+            }
+          }
+        }
+      }
+    }
+  }
 }

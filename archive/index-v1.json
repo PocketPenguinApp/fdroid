@@ -1,6 +1,6 @@
 {
   "repo": {
-    "timestamp": 1796921613000,
+    "timestamp": 1797018404000,
     "version": 20002,
     "name": "My First F-Droid Archive Demo",
     "icon": "icon.png",
@@ -11,6 +11,85 @@
     "install": [],
     "uninstall": []
   },
-  "apps": [],
-  "packages": {}
+  "apps": [
+    {
+      "antiFeatures": [
+        "NonFreeAdd",
+        "NonFreeNet"
+      ],
+      "authorName": "Pocket Penguin contributors",
+      "categories": [
+        "System"
+      ],
+      "changelog": "https://github.com/PocketPenguinApp/pocket-penguin/releases",
+      "suggestedVersionName": "0.1.3",
+      "suggestedVersionCode": "103",
+      "license": "GPL-3.0-only",
+      "sourceCode": "https://github.com/PocketPenguinApp/pocket-penguin",
+      "webSite": "https://github.com/PocketPenguinApp/pocket-penguin",
+      "added": 1797018402000,
+      "packageName": "io.github.pocketpenguinapp",
+      "lastUpdated": 1797018404000,
+      "localized": {
+        "en-US": {
+          "name": "Pocket Penguin"
+        }
+      }
+    }
+  ],
+  "packages": {
+    "io.github.pocketpenguinapp": [
+      {
+        "added": 1797018402000,
+        "apkName": "pocket-penguin-0.1.0.apk",
+        "hash": "27463f78c78b977d3663ae6fda9ba49d3ec88747b156fc6707132841253949ae",
+        "hashType": "sha256",
+        "minSdkVersion": 24,
+        "nativecode": [
+          "arm64-v8a"
+        ],
+        "packageName": "io.github.pocketpenguinapp",
+        "sig": "34eda9318404538c270b0140fdf22679",
+        "signer": "c09ded4c87846cda7d8a4b816c5749f9da938cd49f1e37beee473caedf2d48e0",
+        "size": 17624113,
+        "targetSdkVersion": 36,
+        "uses-permission": [
+          [
+            "android.permission.INTERNET",
+            null
+          ],
+          [
+            "android.permission.ACCESS_NETWORK_STATE",
+            null
+          ],
+          [
+            "android.permission.POST_NOTIFICATIONS",
+            null
+          ],
+          [
+            "android.permission.FOREGROUND_SERVICE",
+            null
+          ],
+          [
+            "android.permission.FOREGROUND_SERVICE_SPECIAL_USE",
+            null
+          ],
+          [
+            "android.permission.MANAGE_EXTERNAL_STORAGE",
+            null
+          ],
+          [
+            "android.permission.READ_EXTERNAL_STORAGE",
+            null
+          ],
+          [
+            "android.permission.WRITE_EXTERNAL_STORAGE",
+            28
+          ]
+        ],
+        "versionCode": 100,
+        "versionName": "0.1.0"
+      }
+    ]
+  }
 }
